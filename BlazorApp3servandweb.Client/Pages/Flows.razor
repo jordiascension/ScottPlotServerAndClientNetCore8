@@ -65,12 +65,12 @@
             Logger2 = BlazorPlot.Plot.Add.DataLogger();
 
             // use the right axis (already there by default) for the first logger
-            RightAxis axis1 = (RightAxis)BlazorPlot.Plot.Axes.Right;
+            LeftAxis axis1 = (LeftAxis)BlazorPlot.Plot.Axes.Left;
             Logger1.Axes.YAxis = axis1;
             axis1.Color(Logger1.Color);
 
             // create and add a secondary right axis to use for the other logger
-            RightAxis axis2 = BlazorPlot.Plot.Axes.AddRightAxis();
+            LeftAxis axis2 = BlazorPlot.Plot.Axes.AddLeftAxis();
             Logger2.Axes.YAxis = axis2;
             axis2.Color(Logger2.Color);
 
