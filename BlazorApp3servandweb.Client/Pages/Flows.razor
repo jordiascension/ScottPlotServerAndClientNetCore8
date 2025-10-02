@@ -65,7 +65,7 @@
             Logger1 = BlazorPlot.Plot.Add.DataLogger();
             Logger2 = BlazorPlot.Plot.Add.DataLogger();
 
-            // use the right axis (already there by default) for the first logger
+            // use the left axis (already there by default) for the first logger
             double[] yticks1 = new double[] { -10000, 0, 10000, 20000, 30000, 40000, 50000 };
             LeftAxis axis1 = (LeftAxis)BlazorPlot.Plot.Axes.Left;
             axis1.TickGenerator = new ScottPlot.TickGenerators.NumericManual(
@@ -76,7 +76,7 @@
             axis1.Color(Logger1.Color);
             axis1.LabelText = "Volumetric flow (m3/h)";
 
-            // create and add a secondary right axis to use for the other logger
+            // create and add a secondary left axis to use for the other logger
             LeftAxis axis2 = BlazorPlot.Plot.Axes.AddLeftAxis();
             Logger2.Axes.YAxis = axis2;
             axis2.Color(Logger2.Color);
