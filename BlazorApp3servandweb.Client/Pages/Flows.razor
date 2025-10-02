@@ -42,6 +42,7 @@
 
     protected async void OnFull(MouseEventArgs mouseEventArgs)
     {
+        
         Logger1.ViewFull(); Logger2.ViewFull();
         await JSRuntime.InvokeVoidAsync("alert", "Full View Activatedy!");
 
@@ -65,7 +66,7 @@
             Logger2 = BlazorPlot.Plot.Add.DataLogger();
 
             // use the right axis (already there by default) for the first logger
-            double[] yticks1 = new double[] { -10000, 0, 10000, 20000, 30000 };
+            double[] yticks1 = new double[] { -10000, 0, 10000, 20000, 30000, 40000, 50000 };
             LeftAxis axis1 = (LeftAxis)BlazorPlot.Plot.Axes.Left;
             axis1.TickGenerator = new ScottPlot.TickGenerators.NumericManual(
              positions: yticks1,
